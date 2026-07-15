@@ -88,7 +88,7 @@ export default function FiveVitals() {
       if (cards.length > 0 && track) {
         const totalScroll = track.scrollWidth - window.innerWidth
 
-        gsap.to(track, {
+        const horizAnim = gsap.to(track, {
           x: -totalScroll,
           ease: 'none',
           scrollTrigger: {
@@ -105,16 +105,13 @@ export default function FiveVitals() {
         cards.forEach((card, i) => {
           gsap.from(card, {
             opacity: 0,
-            x: 100,
-            scale: 0.9,
+            y: 40,
+            scale: 0.95,
             duration: 0.6,
             scrollTrigger: {
               trigger: card,
-              containerAnimation: gsap.to(track, {
-                x: -totalScroll,
-                ease: 'none',
-              }),
-              start: 'left 80%',
+              containerAnimation: horizAnim,
+              start: 'left 90%',
               toggleActions: 'play none none reset',
             }
           })

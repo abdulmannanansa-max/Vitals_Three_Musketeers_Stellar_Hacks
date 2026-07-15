@@ -1,13 +1,16 @@
 .five-vitals {
   position: relative;
   z-index: 1;
-  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   overflow: hidden;
 }
 
 .vitals-header {
   text-align: center;
-  padding: 4rem 2rem 3rem;
+  padding: 1.5rem 2rem 1rem;
 }
 
 .vitals-chapter {
@@ -15,19 +18,19 @@
   font-size: 0.7rem;
   letter-spacing: 0.5em;
   color: var(--accent-heartbeat);
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .vitals-title {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-size: clamp(1.8rem, 4vw, 3rem);
   font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.25rem;
 }
 
 .vitals-desc {
-  font-size: 1.1rem;
+  font-size: 0.95rem;
   color: var(--text-secondary);
   font-weight: 300;
 }
@@ -35,7 +38,7 @@
 .vitals-track {
   display: flex;
   gap: 2rem;
-  padding: 2rem 4rem 4rem calc(50vw - 220px);
+  padding: 1rem 4rem 2rem calc(50vw - 220px);
   width: max-content;
   align-items: stretch;
 }

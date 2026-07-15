@@ -26,9 +26,9 @@
   --glow-immune: 0 0 30px rgba(255, 68, 170, 0.4);
 
   /* Text */
-  --text-primary: #e0e8f0;
-  --text-secondary: #8a9ab0;
-  --text-muted: #4a5a6a;
+  --text-primary: #ffffff;
+  --text-secondary: #d1dbe5;
+  --text-muted: #8fa0b5;
   --text-glow: #ffffff;
 
   /* Typography */

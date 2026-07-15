@@ -7,6 +7,7 @@ import MeetSolace from './components/MeetSolace'
 import FiveVitals from './components/FiveVitals'
 import Physician from './components/Physician'
 import Mission from './components/Mission'
+import Uniqueness from './components/Uniqueness'
 import CallToAction from './components/CallToAction'
 import './App.css'
 
@@ -38,6 +39,7 @@ export default function App() {
         <FiveVitals />
         <Physician />
         <Mission />
+        <Uniqueness />
         <CallToAction />
       </div>
     </div>
