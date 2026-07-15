@@ -1,0 +1,108 @@
+.meet-solace {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  padding: 6rem 2rem;
+}
+
+.solace-inner {
+  max-width: 1000px;
+  width: 100%;
+  text-align: center;
+}
+
+.solace-chapter {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.5em;
+  color: var(--accent-hull);
+  margin-bottom: 1.5rem;
+}
+
+.solace-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.text-glow-bio {
+  background: linear-gradient(90deg, var(--accent-hull), var(--accent-heartbeat));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.4));
+}
+
+.solace-subtitle {
+  font-family: var(--font-body);
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  color: var(--text-secondary);
+  font-weight: 300;
+  margin-bottom: 3rem;
+}
+
+.solace-ship-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  animation: drift 15s ease-in-out infinite;
+}
+
+.solace-ship {
+  width: 100%;
+  height: auto;
+}
+
+.ship-hull {
+  filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.2));
+}
+
+.vital-zone {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.vital-zone:hover {
+  transform: scale(1.2);
+}
+
+.solace-techs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.tech-feature {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  padding: 0.6rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.tech-feature:hover {
+  border-color: rgba(0, 212, 255, 0.3);
+  background: rgba(0, 212, 255, 0.05);
+}
+
+.tech-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 10px currentColor;
+}

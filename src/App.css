@@ -1,0 +1,19 @@
+.app-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  color: var(--text-primary);
+  background: transparent;
+}
+
+.sections-container {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+/* Ensure smooth section transitions */
+section {
+  position: relative;
+  width: 100%;
+}

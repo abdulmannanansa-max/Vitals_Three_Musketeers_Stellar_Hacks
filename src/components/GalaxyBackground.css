@@ -1,0 +1,20 @@
+.galaxy-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(8, 15, 35, 1) 0%,
+    rgba(3, 8, 16, 1) 60%,
+    rgba(2, 4, 10, 1) 100%
+  );
+}
+
+.galaxy-background canvas {
+  width: 100% !important;
+  height: 100% !important;
+}

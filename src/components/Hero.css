@@ -1,0 +1,116 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  padding: 2rem;
+}
+
+.hero-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.hero-badge {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.4em;
+  color: var(--accent-hull);
+  padding: 0.5rem 1.5rem;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 100px;
+  background: rgba(0, 212, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 12vw, 10rem);
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  line-height: 1;
+  perspective: 500px;
+  display: flex;
+  gap: 0.05em;
+}
+
+.hero-title .letter {
+  display: inline-block;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #00d4ff 40%,
+    #00ff88 70%,
+    #aa66ff 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.5));
+  text-shadow: none;
+}
+
+.hero-ecg {
+  width: min(90vw, 700px);
+  height: 50px;
+  overflow: hidden;
+}
+
+.hero-ecg svg {
+  width: 100%;
+  height: 100%;
+}
+
+.ecg-path {
+  filter: drop-shadow(0 0 8px rgba(0, 255, 136, 0.6));
+  stroke-dasharray: 2000;
+  stroke-dashoffset: 2000;
+  animation: ecg-draw 3s ease forwards 1.5s;
+}
+
+.hero-subtitle {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  color: var(--text-secondary);
+}
+
+.hero-tagline {
+  font-family: var(--font-body);
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 300;
+  color: var(--accent-heartbeat);
+  font-style: italic;
+  max-width: 500px;
+  text-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  animation: float 2.5s ease-in-out infinite;
+}
+
+.scroll-text {
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  color: var(--text-muted);
+}
+
+.scroll-arrow {
+  color: var(--accent-hull);
+  opacity: 0.6;
+  animation: pulse-glow 2s ease-in-out infinite;
+}

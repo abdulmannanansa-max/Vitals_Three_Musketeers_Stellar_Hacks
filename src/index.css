@@ -1,0 +1,148 @@
+/* ============================================
+   VITALS — Global Design System
+   ============================================ */
+
+:root {
+  /* Deep space palette */
+  --bg-deep: #030810;
+  --bg-surface: rgba(8, 16, 32, 0.85);
+  --bg-glass: rgba(10, 20, 45, 0.6);
+  --bg-card: rgba(12, 24, 48, 0.75);
+
+  /* Vital accent colors */
+  --accent-heartbeat: #00ff88;
+  --accent-hull: #00d4ff;
+  --accent-neural: #ffaa00;
+  --accent-fuel: #aa66ff;
+  --accent-immune: #ff44aa;
+  --accent-danger: #ff3344;
+  --accent-primary: #00d4ff;
+
+  /* Glow variants */
+  --glow-heartbeat: 0 0 30px rgba(0, 255, 136, 0.4);
+  --glow-hull: 0 0 30px rgba(0, 212, 255, 0.4);
+  --glow-neural: 0 0 30px rgba(255, 170, 0, 0.4);
+  --glow-fuel: 0 0 30px rgba(170, 102, 255, 0.4);
+  --glow-immune: 0 0 30px rgba(255, 68, 170, 0.4);
+
+  /* Text */
+  --text-primary: #e0e8f0;
+  --text-secondary: #8a9ab0;
+  --text-muted: #4a5a6a;
+  --text-glow: #ffffff;
+
+  /* Typography */
+  --font-display: 'Orbitron', monospace;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --section-padding: 100vh;
+  --content-max: 1200px;
+}
+
+/* Reset */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto; /* GSAP handles scrolling */
+  overflow-x: hidden;
+  background: var(--bg-deep);
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: var(--bg-deep);
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 212, 255, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 212, 255, 0.5);
+}
+
+/* Selection */
+::selection {
+  background: rgba(0, 212, 255, 0.3);
+  color: var(--text-glow);
+}
+
+/* Utility: fade transitions */
+.fade-up {
+  opacity: 0;
+  transform: translateY(60px);
+}
+
+.fade-in {
+  opacity: 0;
+}
+
+.scale-in {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+/* ECG Keyframes */
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.15); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.1); }
+  60% { transform: scale(1); }
+}
+
+@keyframes scan-line {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100vw); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes blink {
+  0%, 90%, 100% { opacity: 1; }
+  95% { opacity: 0; }
+}
+
+@keyframes drift {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(10px, -10px) rotate(1deg); }
+  66% { transform: translate(-5px, 5px) rotate(-0.5deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+/* ECG line drawing animation */
+@keyframes ecg-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
