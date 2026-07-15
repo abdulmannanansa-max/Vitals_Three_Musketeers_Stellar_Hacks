@@ -1,5 +1,7 @@
 # VITALS — Bio-Diagnostic Interface
 
+> **Official Live Demo:** [vitals-gamma.vercel.app](https://vitals-gamma.vercel.app/)
+>
 > *"You're not flying a ship, you're treating a patient."*
 
 **VITALS** is a cinematic, scroll-driven storytelling landing page illustrating a high-concept medical dashboard for the living bioship **Solace**. While traditional space frontier projects feature steering controls, reactor thrusters, and tactical weapons, VITALS reframes the dashboard into a medical monitor. The Physician is a hybrid doctor-engineer diagnosing the ship's stress, symptoms, and organic failures.
